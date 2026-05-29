@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Church Attendance System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Church Attendance</h1>
+
+  <div id="mainCard" class="card">
+    <h2>Member Attendance</h2>
+
+    <input type="text" id="memberIdInput" placeholder="Enter Membership ID">
+
+    <button onclick="checkMember()">Continue</button>
+
+    <hr>
+
+    <h3>New Member?</h3>
+
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="tel" id="phone" placeholder="Phone Number">
+    <input type="text" id="area" placeholder="Area / Group">
+
+    <button onclick="registerMember()">Register Member</button>
+
+    <div id="message"></div>
+  </div>
+
+  <div class="card">
+    <h2>Admin Login</h2>
+
+    <input type="password" id="adminPassword" placeholder="Admin Password">
+
+    <button onclick="adminLogin()">Login</button>
+  </div>
+
+  <div id="adminPanel" class="card hidden">
+    <h2>Admin Dashboard</h2>
+
+    <button onclick="showMembers()">View Members</button>
+    <button onclick="showAttendance()">View Attendance</button>
+
+    <div id="adminData"></div>
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
